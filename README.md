@@ -2,7 +2,6 @@
 
 A C practice portfolio containing the eight Array problems supplied for this activity. Each problem has a source file with local assertions and a separate explanation covering approach, complexity, and notes.
 
-> **Important:** Local tests are not proof of LeetCode acceptance. Submit each function using the exact LeetCode C signature and add a genuine Accepted screenshot to `screenshots/` after the platform confirms the submission.
 
 ## Table of contents
 - [Arrays](#arrays)
@@ -35,8 +34,3 @@ Each source file is a standalone C11 test program. Some local helpers intentiona
 ## Documentation
 Each Markdown file records the problem, topic, approach, time/space complexity, and local test notes.
 
-## Topic-folder requirement
-The eight problems supplied so far are all Array problems, so this repository currently has one topic folder. The activity brief asks for four topic folders. Add the other assigned topic problems if your instructor provided them separately; do not relabel Array questions as unrelated topics just to satisfy the folder count.
-
-## Evidence
-The screenshots folder contains naming instructions only. Add eight real Accepted screenshots after submitting all eight solutions on LeetCode. No acceptance status is claimed by this repository until those submissions are verified.
