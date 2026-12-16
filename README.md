@@ -1,40 +1,42 @@
 # LeetCode Solutions Portfolio
 
-A collection of eight practice solutions in C, organized by topic. Each problem has a source file, explanation, and local test cases.
+A C practice portfolio containing the eight Array problems supplied for this activity. Each problem has a source file with local assertions and a separate explanation covering approach, complexity, and notes.
 
-> **Submission note:** These are practice implementations, not proof of LeetCode acceptance. Submit each solution on LeetCode using the required language and replace/add genuine Accepted screenshots in `screenshots/`.
+> **Important:** Local tests are not proof of LeetCode acceptance. Submit each function using the exact LeetCode C signature and add a genuine Accepted screenshot to `screenshots/` after the platform confirms the submission.
 
 ## Table of contents
 - [Arrays](#arrays)
-- [Strings](#strings)
-- [Linked Lists](#linked-lists)
-- [Stack and Queue](#stack-and-queue)
+- [Local testing](#local-testing)
+- [Documentation](#documentation)
 - [Progress](PROGRESS.md)
-- [Evidence](screenshots/README.md)
+- [Submission evidence](screenshots/README.md)
 
 ## Arrays
-- Two Sum — `Arrays/two_sum.c`
-- Best Time to Buy and Sell Stock — `Arrays/best_time_buy_sell_stock.c`
+| LeetCode # | Problem | Source | Documentation |
+|---:|---|---|---|
+| 1 | Two Sum | [two_sum.c](Arrays/two_sum.c) | [two_sum.md](docs/two_sum.md) |
+| 4 | Median of Two Sorted Arrays | [median_two_sorted_arrays.c](Arrays/median_two_sorted_arrays.c) | [median_two_sorted_arrays.md](docs/median_two_sorted_arrays.md) |
+| 11 | Container With Most Water | [container_with_most_water.c](Arrays/container_with_most_water.c) | [container_with_most_water.md](docs/container_with_most_water.md) |
+| 14 | Longest Common Prefix | [longest_common_prefix.c](Arrays/longest_common_prefix.c) | [longest_common_prefix.md](docs/longest_common_prefix.md) |
+| 15 | 3Sum | [three_sum.c](Arrays/three_sum.c) | [three_sum.md](docs/three_sum.md) |
+| 16 | 3Sum Closest | [three_sum_closest.c](Arrays/three_sum_closest.c) | [three_sum_closest.md](docs/three_sum_closest.md) |
+| 18 | 4Sum | [four_sum.c](Arrays/four_sum.c) | [four_sum.md](docs/four_sum.md) |
+| 26 | Remove Duplicates from Sorted Array | [remove_duplicates_sorted_array.c](Arrays/remove_duplicates_sorted_array.c) | [remove_duplicates_sorted_array.md](docs/remove_duplicates_sorted_array.md) |
 
-## Strings
-- Valid Anagram — `Strings/valid_anagram.c`
-- Valid Palindrome — `Strings/valid_palindrome.c`
+## Local testing
+Requires GCC and Bash. From the repository root, run:
 
-## Linked Lists
-- Reverse Linked List — `LinkedLists/reverse_linked_list.c`
-- Merge Two Sorted Lists — `LinkedLists/merge_two_sorted_lists.c`
-
-## Stack and Queue
-- Valid Parentheses — `StackQueue/valid_parentheses.c`
-- Implement Queue Using Stacks — `StackQueue/queue_using_stacks.c`
-
-## Compile
-Each file is a standalone demonstration program. Example:
 ```bash
-gcc Arrays/two_sum.c -o two_sum
-./two_sum
+bash tests/run_tests.sh
 ```
-Some LeetCode platforms require a function-only submission rather than `main()`. Copy the corresponding function into LeetCode's provided editor format when submitting.
 
-## Complexity
-See the individual `.md` files for time and space complexity.
+Each source file is a standalone C11 test program. Some local helpers intentionally use simplified return values (such as counting unique triplets) to make assertions easy; the corresponding documentation explains where to adapt the helper to LeetCode's exact C function signature before submitting.
+
+## Documentation
+Each Markdown file records the problem, topic, approach, time/space complexity, and local test notes.
+
+## Topic-folder requirement
+The eight problems supplied so far are all Array problems, so this repository currently has one topic folder. The activity brief asks for four topic folders. Add the other assigned topic problems if your instructor provided them separately; do not relabel Array questions as unrelated topics just to satisfy the folder count.
+
+## Evidence
+The screenshots folder contains naming instructions only. Add eight real Accepted screenshots after submitting all eight solutions on LeetCode. No acceptance status is claimed by this repository until those submissions are verified.
